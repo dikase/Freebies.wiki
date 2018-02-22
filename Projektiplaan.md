@@ -9,6 +9,7 @@ Veebikeskkonna arendus koosneb kolmest iteratsioonist, millest igaüks eraldi ko
 ### 2.Iteratsioon
 
 * Kasutaja saab valida kategooria sorteerimiseks
+* Kasutaja saab toodet vaadata
 * Kasutaja saab teiste tooteid kommenteerida
 ### 3.Iteratsioon
 
