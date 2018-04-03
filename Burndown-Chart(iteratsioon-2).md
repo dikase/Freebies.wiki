@@ -1,1 +1,1 @@
-![pilt](https://drive.google.com/file/d/19drE_trmmHpjhr1j-bPOSwUYksyTyEBM/view?usp=sharing)
+![](https://www.upload.ee/image/8285603/Burndown_Chart.jpg)
