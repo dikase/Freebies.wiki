@@ -13,8 +13,7 @@ Veebikeskkonna arendus koosneb kolmest iteratsioonist, millest igaüks eraldi ko
 
 ### 3.Iteratsioon
 
-* Kasutaja saab toodet muuta
 * Kasutaja saab toodet kustutada(arhiivi/toote olekumuutus)
-* Kasutaja saab teiste tooteid kommenteerida?
+* Kasutaja saab toodet valida
 
 ***
