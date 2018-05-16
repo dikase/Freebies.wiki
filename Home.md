@@ -1,1 +1,1 @@
-Welcome to the Tarkvaratehnika wiki!
+Welcome to the Freebies wiki!
